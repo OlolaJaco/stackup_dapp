@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "/home/olola_jaco/Documents/solidity_practice/stack-dapp/smart-contract/contracts/Stackup.sol": {
+      "lastModificationDate": 1774624604950,
+      "contentHash": "4872c5a3c7d3425c5d799469e7f141e9",
+      "sourceName": "contracts/Stackup.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.4"
+      ],
+      "artifacts": [
+        "StackUp"
+      ]
+    }
+  }
+}
